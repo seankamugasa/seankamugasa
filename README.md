@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 # Hi, I'm Sean
 
@@ -84,7 +84,6 @@ I'm interested in thoughtful conversations, practical collaborations and challen
 
 - **Portfolio:** [www.seankamz.com](https://www.seankamz.com/)
 - **LinkedIn:** [Sean Kamugasa](https://www.linkedin.com/in/sean-kamugasa/)
-- **GitHub:** [@seankamugasa](https://github.com/seankamugasa)
 
 ---
 
