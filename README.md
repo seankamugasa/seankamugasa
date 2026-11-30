@@ -6,7 +6,7 @@
 
 I build practical AI-powered applications, backend systems and data-driven tools that solve real-world problems.
 
-[Portfolio](https://www.seankamz.com/) · [LinkedIn](https://www.linkedin.com/in/sean-kamugasa/) · [GitHub](https://github.com/seankamugasa)
+[Portfolio](https://www.seankamz.com/) · [LinkedIn](https://www.linkedin.com/in/sean-kamugasa/)
 
 </div>
 
