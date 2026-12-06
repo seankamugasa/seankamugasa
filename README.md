@@ -47,7 +47,7 @@ I believe access to quality technology education should not be limited by someon
 
 An AI-powered agricultural assistant designed to bring together domain knowledge and current information to support agricultural questions and research. It uses retrieval-augmented generation (RAG) to retrieve relevant knowledge and combines it with web search to provide context-grounded responses.
 
-**Technical focus:** `GPT-4.1 Mini` · `RAG` · `Redis Vector Search` · `Tavily`
+**Technical focus:** `GPT-6 Luna` · `RAG` · `Redis Vector Search` · `Tavily`
 
 [Live Application](https://www.agroverse.site/) · [Project Write-up](https://www.seankamz.com/work/agroverse-ai)
 
