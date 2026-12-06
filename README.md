@@ -1,4 +1,5 @@
- <div align="left">
+
+<div align="left">
 
 # Hi, I'm Sean 👋
 
@@ -73,9 +74,15 @@ I choose technologies based on the problem being solved, system requirements and
 
 ## Community & Development Work
 
-Beyond engineering, I contribute to community development through programme management, volunteering and proposal development.
+### VEROWGDEC — Head of Programs (Volunteer)
 
-I am particularly interested in initiatives that use practical skills, collaboration and technology to address challenges in education, opportunity and community development.
+Alongside my technology career, I volunteer as **Head of Programs at VEROWGDEC**, a community-based organisation working to improve lives through education, humanitarian assistance and community development.
+
+Within my first 12 months in the role, I developed grant proposals that secured approximately **US$99,760 in funding** for initiatives covering education, food assistance, healthcare, shelter, water access, land acquisition and community development.
+
+I also trained staff in **Monitoring & Evaluation (M&E) practices and tools**, strengthening their capacity to track programme activities, monitor progress and assess results.
+
+This experience has strengthened my interest in using technology, data and practical problem-solving to support organisations and initiatives creating meaningful social impact.
 
 ## Engineering Interests
 
