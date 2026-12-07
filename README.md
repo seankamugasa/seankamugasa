@@ -78,7 +78,7 @@ I choose technologies based on the problem being solved, system requirements and
 
 Alongside my technology career, I volunteer as **Head of Programs at VEROWGDEC**, a community-based organisation working to improve lives through education, humanitarian assistance and community development.
 
-Within my first 12 months in the role, I developed grant proposals that secured approximately **US$99,760 in funding** for initiatives covering education, food assistance, healthcare, shelter, water access, land acquisition and community development.
+Within my first 12 months in the role, I developed grant proposals that secured approximately **$99,760 USD in funding** for initiatives covering education, food assistance, healthcare, shelter, water access, land acquisition and community development.
 
 I also trained staff in **Monitoring & Evaluation (M&E) practices and tools**, strengthening their capacity to track programme activities, monitor progress and assess results.
 
