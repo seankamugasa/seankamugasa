@@ -59,18 +59,26 @@ A voice assistant project exploring natural spoken interaction with large langua
 
 [Live Application](https://pynova.site/) · [Project Write-up](https://www.seankamz.com/work/pynova-voice-assistant)
 
-## Technical Toolkit
+## Technical Toolkit & Capabilities
 
-| Category | Technologies & Tools |
+My technical toolkit spans AI application engineering, software development, data analytics, business intelligence and technical delivery. I work with different tools depending on the problem, architecture and operational requirements.
+
+| Category | Tools & Technologies |
 | --- | --- |
-| Programming & Data | Python, SQL |
-| Backend Development | Django, REST APIs |
-| AI & Machine Learning Applications | LLMs, RAG, Vector Search, Conversational AI, Voice AI |
-| Data & Business Intelligence | Power BI, Tableau, Microsoft Excel |
-| Databases & Data Platforms | PostgreSQL, Redis |
-| Digital Collaboration | Microsoft 365, SharePoint, Microsoft Teams |
+| **Programming & Scripting** | Python,SQL |
+| **Backend & Application Development** | Django, REST APIs, Backend Architecture |
+| **AI & LLM Engineering** | Large Language Models (LLMs), RAG Architectures, Vector Search, Knowledge-Grounded AI Assistants, Conversational AI, Voice AI |
+| **AI & Speech Technologies** | Groq, Deepgram Aura, Tavily, LLM Integration, Speech-to-Text and Text-to-Speech Integrations |
+| **Data Analytics & Processing** | Python, SQL, Microsoft Excel, ETL, Data Cleaning, Data Validation, Data Modelling |
+| **Business Intelligence & Visualisation** | Microsoft Power BI, Tableau, Excel|
+| **Databases & Data Platforms** | PostgreSQL, Oracle, MySQL, Redis|
+| **Digital Data Collection** | ODK, Digital Questionnaires, Skip Logic, Conditional Questions, Validation Rules |
+| **Version Control & Deployment** | Git, GitHub, Railway, CloudFlare|
+| **Productivity & Collaboration** | Microsoft 365, Microsoft SharePoint, Microsoft Teams |
 
-I choose technologies based on the problem being solved, system requirements and the operational environment rather than adopting tools simply because they are popular.
+I also bring practical experience in data quality assurance, dashboard development, reporting automation, performance optimisation, system integration, stakeholder engagement and technical project delivery.
+
+I select technologies based on the problem being solved, system requirements and the operational environment rather than adopting tools simply because they are popular.
 
 ## Community & Development Work
 
@@ -78,7 +86,7 @@ I choose technologies based on the problem being solved, system requirements and
 
 Alongside my technology career, I volunteer as **Head of Programs at VEROWGDEC**, a community-based organisation working to improve lives through education, humanitarian assistance and community development.
 
-Within my first 12 months in the role, I developed grant proposals that secured approximately **$99,760 USD in funding** for initiatives covering education, food assistance, healthcare, shelter, water access, land acquisition and community development.
+Within my first 12 months in the role, I developed grant proposals that secured approximately **US$99,760 in funding** for initiatives covering education, food assistance, healthcare, shelter, water access, land acquisition and community development.
 
 I also trained staff in **Monitoring & Evaluation (M&E) practices and tools**, strengthening their capacity to track programme activities, monitor progress and assess results.
 
